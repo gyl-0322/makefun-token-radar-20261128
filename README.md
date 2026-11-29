@@ -1,5 +1,9 @@
 # Launch Observatory
 
+[![make.fun bounty](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![Live rank](https://make.fun/badge/token-radar-01/gyl-0322/makefun-token-radar-20261128/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![Live reward](https://make.fun/badge/token-radar-01/gyl-0322/makefun-token-radar-20261128/reward.svg)](https://make.fun/bounty/token-radar-01)
+
 Offline protocol research dashboard for [make.fun token radar](https://make.fun/bounty/token-radar-01). **Not submitted.**
 
 The model reads the supplied sealed snapshot, fits a robust category-relative market-cap/TVL multiple, shrinks sparse peer sets toward the global median, and applies bounded momentum and tracking-age factors. Each row shows a scenario interval, evidence quality and an explicit research plan. It does not predict a launch, allocation or return. Existing tokens and possible wrapped products have separate views.
